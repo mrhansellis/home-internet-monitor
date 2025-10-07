@@ -1,0 +1,27 @@
+# Logs and reports
+Logs/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# Jupyter notebooks checkpoints (if you experiment later)
+.ipynb_checkpoints/
+
+# PowerShell history / temp
+*.pshistory
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,2 @@
+{"ts_iso":"2025-09-27T10:09:08.5132706-07:00","host":"DESKTOP-0QN26VL","status":"OK","targets":{"c":{"ip":"1.1.1.1","ok":true,"rtt_ms":31,"error":null},"g":{"ip":"8.8.8.8","ok":true,"rtt_ms":26,"error":null}}}
+{"ts_iso":"2025-09-27T10:09:18.6618772-07:00","host":"DESKTOP-0QN26VL","status":"OK","targets":{"c":{"ip":"1.1.1.1","ok":true,"rtt_ms":29,"error":null},"g":{"ip":"8.8.8.8","ok":true,"rtt_ms":24,"error":null}}}
